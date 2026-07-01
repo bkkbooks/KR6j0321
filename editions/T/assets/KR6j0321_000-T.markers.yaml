@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR6j0321/T/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: KR6j0321_T_000-0489a02, ed: T, 'n': 0489a02}
+  - {type: line-break, offset: 0, content: '', id: KR6j0321_T_000-0489a03, ed: T, 'n': 0489a03}
+  - {type: line-break, offset: 0, content: '', id: KR6j0321_T_000-0489a04, ed: T, 'n': 0489a04}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6j0321_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6j0321_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6j0321_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn7}
+  - {type: punctuation, offset: 0, content: '[', id: KR6j0321_T_000-bkkpn8}
+  - {type: punctuation, offset: 0, content: c, id: KR6j0321_T_000-bkkpn9}
+  - {type: punctuation, offset: 0, content: f, id: KR6j0321_T_000-bkkpn10}
+  - {type: punctuation, offset: 0, content: ., id: KR6j0321_T_000-bkkpn11}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6j0321_T_000-bkkpn12}
+  - {type: punctuation, offset: 0, content: o, id: KR6j0321_T_000-bkkpn13}
+  - {type: punctuation, offset: 0, content: s, id: KR6j0321_T_000-bkkpn14}
+  - {type: punctuation, offset: 0, content: ., id: KR6j0321_T_000-bkkpn15}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn16}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn17}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn18}
+  - {type: punctuation, offset: 0, content: '2', id: KR6j0321_T_000-bkkpn19}
+  - {type: punctuation, offset: 0, content: ',', id: KR6j0321_T_000-bkkpn20}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn21}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn22}
+  - {type: punctuation, offset: 0, content: '1', id: KR6j0321_T_000-bkkpn23}
+  - {type: punctuation, offset: 0, content: '3', id: KR6j0321_T_000-bkkpn24}
+  - {type: punctuation, offset: 0, content: ']', id: KR6j0321_T_000-bkkpn25}
+  - {type: line-break, offset: 0, content: '', id: KR6j0321_T_000-0489a05, ed: T, 'n': 0489a05}
+  body: []
+  back: []
+hash: sha256:830cd543f2960107c182f9defca05645dd5685c08bb689c69c693abfe39367e2

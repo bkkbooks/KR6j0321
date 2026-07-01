@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0321/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0321/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 青頸觀自在菩薩心陀羅尼經
+  identifiers:
+    krp: KR6j0321
+    cbeta: T20n1111
+    cbeta_old_id: T20n1111
+    authorityid: CA0002582
+    json_key: T1111
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1111.xml
+    old_id: T20n1111
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0321_000-T.yaml, hash: 'sha256:5bb1e05648a419a4f15c4c459280c3caa86044175783dcc1216da2595a3dfa61'}
+  - {seq: 1, filename: KR6j0321_001-T.yaml, hash: 'sha256:e5da14eaa96ee02bbad3eb86f1f93f987229d13a57d06516f1de7d7f4016b942'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0321_000-T.markers.yaml, hash: 'sha256:830cd543f2960107c182f9defca05645dd5685c08bb689c69c693abfe39367e2'}
+  - {seq: 1, role: markers, filename: assets/KR6j0321_001-T.markers.yaml, hash: 'sha256:e0f08d67c60509d747907bbef002ed4d8d6311446b9fed07a118c8bf82f951fc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0321_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2268
+  label: 青頸觀自在菩薩心陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:6300cb20f83306ce9ea49492eed380daf056b554b7f1ad063faa5256c9a30c19
