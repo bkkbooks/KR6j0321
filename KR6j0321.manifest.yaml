@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0321_000.yaml, hash: 'sha256:5bb1e05648a419a4f15c4c459280c3caa86044175783dcc1216da2595a3dfa61'}
-  - {seq: 1, filename: KR6j0321_001.yaml, hash: 'sha256:a089e47a14322cc75a8b7eb8d9fbff0180f071540a5fb186efd4990c479c5ad9'}
+  - {seq: 1, filename: KR6j0321_001.yaml, hash: 'sha256:e5da14eaa96ee02bbad3eb86f1f93f987229d13a57d06516f1de7d7f4016b942'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0321_001.markers.yaml, hash: 'sha256:4b0f0e8d3373448236962087b5a89c0027906986608905851a796280a271c4bc'}
+  - {seq: 0, role: markers, filename: assets/KR6j0321_000.markers.yaml, hash: 'sha256:0a65a0684c3806ca3049c4c8f3503595e65100be7e929a1bb7ca55611e91d737'}
+  - {seq: 1, role: markers, filename: assets/KR6j0321_001.markers.yaml, hash: 'sha256:cbdbd29d755ce65670ad08e49763d56d88b2b62dba135131df3b685d63ab180d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 青頸觀自在菩薩心陀羅尼經
   type: juan
   level: 1
-hash: sha256:68c4e48a9de44c32b69bf2f8f5d126d1b08f6af9fa3682617121c9a967a16028
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:50e6194e7b870b489e250a0cb74c122aa285b162154e5cb4e53e4601ab6a6abf
