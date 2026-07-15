@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0321/v1
 canonical_location: https://kanripo.org/bkk/KR6j0321/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 青頸觀自在菩薩心陀羅尼經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0321_000.yaml, hash: 'sha256:5bb1e05648a419a4f15c4c459280c3caa86044175783dcc1216da2595a3dfa61'}
-  - {seq: 1, filename: KR6j0321_001.yaml, hash: 'sha256:e5da14eaa96ee02bbad3eb86f1f93f987229d13a57d06516f1de7d7f4016b942'}
+  - {seq: 1, filename: KR6j0321_001.yaml, hash: 'sha256:11f10a8dc89f507e4fa83eb786b89e5f80b504f7ee9aa20c1f3ed007e477f0f3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0321_000.markers.yaml, hash: 'sha256:0a65a0684c3806ca3049c4c8f3503595e65100be7e929a1bb7ca55611e91d737'}
-  - {seq: 1, role: markers, filename: assets/KR6j0321_001.markers.yaml, hash: 'sha256:cbdbd29d755ce65670ad08e49763d56d88b2b62dba135131df3b685d63ab180d'}
+  - {seq: 1, role: markers, filename: assets/KR6j0321_001.markers.yaml, hash: 'sha256:9acc81a64613ec3cca850cee2e97f172b243f73ff9bf6f8f168f92e0a9139cca'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 青頸觀自在菩薩心陀羅尼經
   type: juan
   level: 1
-hash: sha256:50e6194e7b870b489e250a0cb74c122aa285b162154e5cb4e53e4601ab6a6abf
+hash: sha256:ebc3b716295490403c2702929baf214ea5fd47aa17e26af414542e8b39a9b12e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
